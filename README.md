@@ -1,14 +1,14 @@
 # Atom
 
-Atom is a terminal chat app for Linux. It streams replies from a local Ollama model and saves conversations on your machine. Once the model and dependencies are installed, you can chat offline.
+Local AI chat for your Linux terminal. Replies stream from Ollama, chats stay on your machine, and yes, the terminal needed another app.
 
 ## Run it
 
-You'll need Git, Python 3.10+, SQLite 3.35+, and Ollama. Start Ollama with `ollama serve` if it isn't already running.
+You’ll need Git, Python 3.10+, SQLite 3.35+, and Ollama. If Ollama isn’t running, start it with `ollama serve` in another terminal.
 
 ```sh
-git clone https://github.com/DhruvCodess/atom-terminal.git
-cd atom-terminal
+git clone https://github.com/Oddpin/atom.git
+cd atom
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install .
@@ -16,13 +16,18 @@ ollama pull qwen3:14b
 atom
 ```
 
-## Using Atom
+Once setup is done, you can chat offline.
 
-- Send a message to start a saved chat. Type `/new` to start another.
-- Press **←** in an empty input to browse saved chats by date.
-- Use `/rename New title` to rename the current chat or `/delete` to remove it.
-- Press **/** for shortcuts or **F1** for keybindings.
+## Get around
 
-Chats live in `~/.local/share/atom/chats.sqlite3`, or under `$XDG_DATA_HOME/atom/` if configured. You can run multiple Atom sessions, with each saved chat open in one terminal at a time.
+| Key or command | What it does |
+| --- | --- |
+| **←** on an empty prompt | Browse saved chats |
+| `/new` | Start a fresh chat |
+| `/rename New title` | Give the current chat a better name |
+| `/delete` | Delete the current chat |
+| **/** or **F1** | Show commands or keybindings |
 
-Atom is an early chat prototype. File tools and web search are planned.
+Chats are saved in `~/.local/share/atom/chats.sqlite3` by default. If you set `XDG_DATA_HOME`, look in its `atom/` directory.
+
+Atom is an early prototype. File tools and web search are on the list.
