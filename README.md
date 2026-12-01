@@ -1,6 +1,6 @@
 # Atom
 
-A local personal assistant for your Linux terminal. Ask it to draft a message, sort out your plans, or make sense of the mess you just pasted. It runs on Ollama and keeps your chats on your machine. Your questionable plans are your business.
+A local personal assistant for your Linux terminal. Ask it to draft a message, sort out your plans, or make sense of the mess you just pasted. It runs on Ollama and keeps your chats on your machine.
 
 ## Start
 
