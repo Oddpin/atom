@@ -16,3 +16,5 @@ ollama pull qwen3:14b
 ```
 
 Type `atom` to start. Once the model is downloaded and setup is done, it works offline.
+
+Still a work in progress. The README got here first.
